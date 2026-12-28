@@ -243,6 +243,54 @@
   <footer class="site-footer">
     <div class="shell footer-inner"><a class="footer-brand" href="#home">Nilotpal Paul<span>.</span></a><span>PRODUCT LEADER · ENTERPRISE AI · PLATFORMS</span><span>© <span id="year"></span></span></div>
   </footer>
+
+  <div class="ask-agent-root">
+    <button class="ask-agent-launcher" id="askAgentLauncher" type="button" aria-haspopup="dialog" aria-controls="askAgentPanel" aria-expanded="false">
+      <span class="ask-agent-spark" aria-hidden="true">✦</span>
+      <span>Ask AI</span>
+    </button>
+
+    <section class="ask-agent-panel" id="askAgentPanel" role="dialog" aria-label="Ask Nilotpal's AI portfolio assistant" aria-modal="false" hidden>
+      <header class="ask-agent-header">
+        <div class="ask-agent-brand">
+          <span class="ask-agent-avatar" aria-hidden="true">NP</span>
+          <span>
+            <strong>Ask Nilotpal</strong>
+            <small><span class="ask-agent-online-dot"></span> AI portfolio assistant</small>
+          </span>
+        </div>
+        <button class="ask-agent-close" id="askAgentClose" type="button" aria-label="Close assistant">×</button>
+      </header>
+
+      <div class="ask-agent-disclosure">An AI assistant answering questions about Nilotpal's professional experience.</div>
+
+      <div class="ask-agent-messages" id="askAgentMessages" aria-live="polite" aria-relevant="additions">
+        <div class="ask-agent-message assistant">
+          <div class="ask-agent-bubble">Hi! I can help you explore Nilotpal's product leadership experience across enterprise AI, life sciences, fintech, payments, compliance and recruitment technology. What would you like to know?</div>
+        </div>
+        <div class="ask-agent-suggestions" id="askAgentSuggestions">
+          <button type="button" data-question="Tell me about Nilotpal's product leadership experience.">Product leadership</button>
+          <button type="button" data-question="What AI and agentic products has Nilotpal worked on?">AI &amp; agents</button>
+          <button type="button" data-question="What recruitment technology and ATS experience does Nilotpal bring from Naukri?">ATS &amp; recruitment tech</button>
+          <button type="button" data-question="How is Nilotpal's experience relevant to a Director or VP Product role?">Role fit</button>
+        </div>
+      </div>
+
+      <form class="ask-agent-form" id="askAgentForm">
+        <label class="sr-only" for="askAgentInput">Ask a question about Nilotpal's experience</label>
+        <textarea id="askAgentInput" rows="2" maxlength="1200" placeholder="Ask about experience, products or outcomes…" required></textarea>
+        <button id="askAgentSend" type="submit" aria-label="Send message">
+          <span aria-hidden="true">↑</span>
+        </button>
+      </form>
+      <div class="ask-agent-footer">
+        <span id="askAgentStatus" role="status">Answers are based on verified portfolio information.</span>
+        <span>Powered by Cloudflare AI</span>
+      </div>
+    </section>
+  </div>
+
   <script src="script.js"></script>
+  <script src="assistant.js"></script>
 </body>
 </html>
