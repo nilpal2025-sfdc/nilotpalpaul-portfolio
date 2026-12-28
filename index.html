@@ -13,7 +13,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Nilotpal Paul home">Nilotpal Paul<span>.</span></a>
@@ -21,7 +20,6 @@
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#approach">Philosophy</a>
-        <a href="#playground">AI playground</a>
         <a href="#experience">Experience</a>
         <a href="#work">Selected work</a>
         <a href="#writing">Writing</a>
@@ -35,16 +33,13 @@
       <div class="hero-layout">
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-dot"></span> PRODUCT LEADER · ENTERPRISE AI · PLATFORMS</p>
-          <p class="hero-kicker">Enterprise AI × platforms × regulated markets.</p>
+          <p class="hero-kicker">From complexity to outcomes.</p>
           <h1 id="hero-title">Nilotpal<br>Paul<span>.</span></h1>
-          <h2>I turn complex customer, technology and regulatory challenges into products that scale.</h2>
-          <p class="hero-summary">A product leader with 14 years of product management experience across Salesforce, Uber, PayPal, Ola and Naukri—building enterprise AI, financial infrastructure and consumer platforms.</p>
+          <h2>I build AI-powered products and platforms for complex, regulated businesses.</h2>
+          <p class="hero-summary">I lead product strategy across clinical development, HCP engagement, financial infrastructure and compliance. Over 14 years, I’ve built products and scaled platforms at Salesforce, Uber, PayPal, Ola and Naukri.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore product case studies <span>↘</span></a>
-            <a class="text-link" href="#writing">Explore my thinking <span>↗</span></a>
-          </div>
-          <div class="hero-proof-points" aria-label="Areas of product leadership">
-            <span><i></i> Product strategy</span><span><i></i> AI product leadership</span><span><i></i> Global platform scale</span>
+            <a class="button button-primary" href="#work">View selected work <span>↘</span></a>
+            <a class="text-link" href="https://www.linkedin.com/in/nilotpalp/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span>↗</span></a>
           </div>
           <p class="hero-location">BENGALURU, INDIA <span>·</span> PRODUCT STRATEGY & EXECUTION</p>
         </div>
@@ -53,27 +48,6 @@
           <figcaption><span>PRODUCT LEADERSHIP</span><span>ENTERPRISE AI · PLATFORMS</span></figcaption>
         </figure>
       </div>
-    </section>
-
-    <section class="visitor-paths shell" aria-label="Explore this portfolio">
-      <a class="visitor-path" href="#work">
-        <span class="visitor-path-index">01 / FOR RECRUITERS &amp; HIRING LEADERS</span>
-        <strong>Assess product leadership</strong>
-        <span>Explore scope, decisions and outcomes across five organisations.</span>
-        <b>Explore case studies <em>↗</em></b>
-      </a>
-      <a class="visitor-path" href="#playground">
-        <span class="visitor-path-index">02 / FOR AI &amp; TECHNOLOGY LEADERS</span>
-        <strong>Experience the product thinking</strong>
-        <span>Try illustrative enterprise AI workflows and see the human checkpoints.</span>
-        <b>Open AI playground <em>↗</em></b>
-      </a>
-      <a class="visitor-path" href="#writing">
-        <span class="visitor-path-index">03 / FOR PRODUCT PEERS</span>
-        <strong>Explore ideas and perspectives</strong>
-        <span>Read writing on AI, product strategy and leadership.</span>
-        <b>Read perspectives <em>↗</em></b>
-      </a>
     </section>
 
     <section class="proof-section" aria-label="Selected career outcomes">
@@ -133,79 +107,19 @@
 
 
 
-        
-
-    <section class="section playground-section" id="playground">
+    <section class="section experience-section" id="experience">
       <div class="shell">
-        <div class="section-kicker">03 / AI PRODUCT PLAYGROUND</div>
-        <div class="section-heading">
-          <h2>Explore the product<br><span>thinking in action.</span></h2>
-          <p>Two small, interactive examples of how AI can support complex enterprise workflows—with context, explainability and human review built into the experience.</p>
-        </div>
-        <div class="playground-disclosure"><span class="playground-disclosure-icon">i</span><p><strong>Illustrative demonstration.</strong> These examples use fictional data and pre-authored outputs. They do not call an AI model, represent Salesforce screens, use customer or patient data, or make operational recommendations.</p></div>
-        <div class="playground-shell">
-          <div class="playground-tabs" role="group" aria-label="Select an illustrative workflow">
-            <button type="button" class="playground-tab active" data-demo="hcp" aria-pressed="true"><span>01</span> HCP visit preparation</button>
-            <button type="button" class="playground-tab" data-demo="site" aria-pressed="false"><span>02</span> Clinical site comparison</button>
-          </div>
-          <div class="playground-workflow" id="hcpDemo">
-            <div class="playground-workflow-copy">
-              <span class="playground-overline">CUSTOMER ENGAGEMENT · FICTIONAL SCENARIO</span>
-              <h3>Prepare for a more informed conversation.</h3>
-              <p>Explore how an assistant could assemble relevant context from a fictional HCP profile and recent interactions—while keeping the field representative in control.</p>
-              <label for="hcpFocus">What is the representative preparing for?</label>
-              <select id="hcpFocus" class="playground-select">
-                <option value="followup">A follow-up after a recent interaction</option>
-                <option value="new">A first discussion on a therapy area</option>
-                <option value="medical">A medical information follow-up</option>
-              </select>
-              <button type="button" class="button button-primary playground-run" id="runHcpDemo">Generate example briefing <span>↗</span></button>
-              <button type="button" class="playground-ask" data-ask-question="How would Nilotpal design an enterprise HCP visit-preparation agent with context, governance and human review?">Discuss the product design with Ask Nilotpal ↗</button>
-            </div>
-            <div class="playground-result" id="hcpResult" aria-live="polite">
-              <div class="playground-result-placeholder"><span>01</span><strong>Your briefing will appear here.</strong><p>Choose a scenario and generate an illustrative output to see how context can be organised for human review.</p></div>
-            </div>
-          </div>
-          <div class="playground-workflow" id="siteDemo" hidden>
-            <div class="playground-workflow-copy">
-              <span class="playground-overline">CLINICAL DEVELOPMENT · FICTIONAL SCENARIO</span>
-              <h3>Compare research sites against study needs.</h3>
-              <p>See how a decision-support experience could organise site signals, surface trade-offs and leave final selection with the study team.</p>
-              <label for="sitePriority">What is the primary evaluation priority?</label>
-              <select id="sitePriority" class="playground-select">
-                <option value="access">Potential patient access</option>
-                <option value="readiness">Study start-up readiness</option>
-                <option value="experience">Relevant trial experience</option>
-              </select>
-              <button type="button" class="button button-primary playground-run" id="runSiteDemo">Compare fictional sites <span>↗</span></button>
-              <button type="button" class="playground-ask" data-ask-question="How would Nilotpal approach an AI-assisted clinical site-selection product, including data quality, explainability and human decision-making?">Discuss the product design with Ask Nilotpal ↗</button>
-            </div>
-            <div class="playground-result" id="siteResult" aria-live="polite">
-              <div class="playground-result-placeholder"><span>02</span><strong>Your comparison will appear here.</strong><p>Choose an evaluation priority and compare synthetic site profiles. No actual sites or patient records are used.</p></div>
-            </div>
-          </div>
-          <div class="playground-principles">
-            <div><span>01</span><strong>Ground in context</strong><p>Use relevant, permissioned information rather than generic prompts.</p></div>
-            <div><span>02</span><strong>Make reasoning reviewable</strong><p>Show the signals and gaps behind a suggested next step.</p></div>
-            <div><span>03</span><strong>Keep humans accountable</strong><p>Support decisions without silently taking ownership away from people.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-<section class="section experience-section" id="experience">
-      <div class="shell">
-        <div class="section-kicker">04 / EXPERIENCE</div>
+        <div class="section-kicker">03 / EXPERIENCE</div>
         <div class="section-heading experience-heading">
           <h2>Experience across<br><span>different worlds.</span></h2>
           <p>From consumer products and global financial infrastructure to enterprise AI.</p>
         </div>
         <div class="experience-list">
-          <article class="experience-item"><time>JAN 2024 — PRESENT</time><div class="experience-info"><div class="experience-company"><img class="experience-logo salesforce-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Salesforce.com_logo.svg" alt="Salesforce logo" loading="lazy" decoding="async"><strong>Salesforce</strong></div><span>Senior Director, Product Management · Life Sciences Cloud</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Product strategy across Clinical Development and Customer Engagement in Life Sciences Cloud.</li><li>AI-enabled candidate matching, Site Selection &amp; Activation, HCP intelligence and voice-based field engagement.</li><li>Product considerations spanning Agentforce, Data Cloud, predictive intelligence and regulated enterprise environments.</li></ul></details></div></article>
-          <article class="experience-item"><time>JAN 2023 — JAN 2024</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/58/Uber_logo_2018.svg" alt="Uber logo" loading="lazy" decoding="async"><strong>Uber</strong></div><span>Group Product Manager · Financial Products & Payment Compliance</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Global financial products, payment compliance, spender and earner onboarding, and payment flows.</li><li>Led four product managers and partnered with an engineering organisation of 50+.</li><li>Drove product work for AML/CTF, sanctions and Mexico regulatory licensing/onshoring strategy.</li></ul></details></div></article>
-          <article class="experience-item"><time>JUL 2017 — DEC 2022</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c6/PayPal_2024.svg" alt="PayPal logo" loading="lazy" decoding="async"><strong>PayPal</strong></div><span>Group Product Manager · Global Compliance & Customer Onboarding</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Global compliance and customer-onboarding platforms across consumer and merchant journeys.</li><li>Reusable KYC workflows, APIs and Compliance as a Service, with SaaS and on-premise capabilities.</li><li>Integrated Xoom, Venmo, Hyperwallet and Zettle; delivered onboarding and tax-compliance programmes across markets.</li></ul></details></div></article>
-          <article class="experience-item"><time>DEC 2016 — JUL 2017</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Ola_Cabs_logo.svg" alt="Ola logo" loading="lazy" decoding="async"><strong>Ola</strong></div><span>Associate Director, Product Management · Driver Platform</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Driver Quality Score based on operational signals and customer ratings.</li><li>Integrated driver-quality signals into ride allocation and connected training, assessment and feedback workflows.</li><li>Outcomes included fewer duty denials and driver-behaviour complaints, and more five-star rides.</li></ul></details></div></article>
-          <article class="experience-item"><time>MAY 2013 — NOV 2016</time><div class="experience-info"><div class="experience-company"><img class="experience-logo naukri-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Naukri.png" alt="Naukri.com logo" loading="lazy" decoding="async"><strong>Naukri.com</strong></div><span>Assistant Vice President (AVP), Product · Mobile & Job Seeker Experience</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Job-seeker mobile products across Android, iOS and Windows, including discovery, recommendations and engagement.</li><li>Offline search, behaviour-based notifications, application status and profile-update experiences.</li><li>Led the initial MVP of Naukri's Recruitment Management System and recruiter mobile capabilities.</li></ul></details></div></article>
+          <article class="experience-item"><time>JAN 2024 — PRESENT</time><div class="experience-info"><div class="experience-company"><img class="experience-logo salesforce-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Salesforce.com_logo.svg" alt="Salesforce logo" loading="lazy" decoding="async"><strong>Salesforce</strong></div><span>Senior Director, Product Management · Life Sciences Cloud</span></div></article>
+          <article class="experience-item"><time>JAN 2023 — JAN 2024</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/58/Uber_logo_2018.svg" alt="Uber logo" loading="lazy" decoding="async"><strong>Uber</strong></div><span>Group Product Manager · Financial Products & Payment Compliance</span></div></article>
+          <article class="experience-item"><time>JUL 2017 — DEC 2022</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c6/PayPal_2024.svg" alt="PayPal logo" loading="lazy" decoding="async"><strong>PayPal</strong></div><span>Group Product Manager · Global Compliance & Customer Onboarding</span></div></article>
+          <article class="experience-item"><time>DEC 2016 — JUL 2017</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Ola_Cabs_logo.svg" alt="Ola logo" loading="lazy" decoding="async"><strong>Ola</strong></div><span>Associate Director, Product Management · Driver Platform</span></div></article>
+          <article class="experience-item"><time>MAY 2013 — NOV 2016</time><div class="experience-info"><div class="experience-company"><img class="experience-logo naukri-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Naukri.png" alt="Naukri.com logo" loading="lazy" decoding="async"><strong>Naukri.com</strong></div><span>Assistant Vice President (AVP), Product · Mobile & Job Seeker Experience</span></div></article>
         </div>
         <div class="earlier-experience"><span>EARLIER FOUNDATION</span><p>Analytics and engineering roles at Wunderman, Target, Trilogy and ANZ (2007–2011). MBA, Faculty of Management Studies, University of Delhi.</p></div>
       </div>
@@ -214,7 +128,7 @@
 
     <section class="section work-section" id="work">
       <div class="shell">
-        <div class="section-kicker">05 / SELECTED WORK</div>
+        <div class="section-kicker">04 / SELECTED WORK</div>
         <div class="section-heading">
           <h2>A few products.<br><span>Clear outcomes.</span></h2>
           <p>Examples of the problems I’ve led, the products built and the impact delivered.</p>
@@ -239,17 +153,6 @@
               <div class="salesforce-capability"><strong>Voice-based Field Engagement Agent</strong><p>An AI agent that enables field representatives to log visits using voice, making visit capture part of the natural post-interaction workflow rather than a separate manual task.</p></div>
             </div>
           </div>
-          <details class="case-study-detail">
-            <summary><span>Case study lens</span><span>Problem · Decisions · Execution · Evidence</span></summary>
-            <div class="case-study-grid">
-              <div><b>Product challenge</b><p>Bring connected clinical-development and customer-engagement workflows into an enterprise life sciences platform while accounting for specialised users, complex data and regulated operating environments.</p></div>
-              <div><b>Strategic choices</b><p>Focus AI on specific workflows: candidate matching, site evaluation, HCP intelligence and voice-based visit capture. Shape those experiences around connected data and responsible enterprise AI considerations.</p></div>
-              <div><b>Leadership &amp; execution</b><p>Lead product strategy and portfolio execution across Clinical Development and Customer Engagement, spanning AI-first capabilities, enterprise platforms and connected data experiences.</p></div>
-              <div><b>Evidence and scale</b><p>The broader Life Sciences Cloud portfolio represents $480M in three-year total contract value across 100+ customers. This is portfolio-level commercial context, not an individual product's recognised revenue or a personal sales result.</p></div>
-            </div>
-          
-            <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's product leadership approach at Salesforce, including the AI and life sciences context. Use only verified portfolio details.">Ask AI about this case study <span>↗</span></button>
-          </details>
           <div class="work-outcome salesforce-proof">
             <div class="outcome-stat"><strong>$480M</strong><span>Salesforce Life Sciences Cloud portfolio: total contract value over three years, across 100+ customers.</span><small>PORTFOLIO SCALE · SALESFORCE</small></div>
             <p class="outcome-context">TCV means total contract value: the aggregate value of contracts over their stated term. This is a three-year portfolio figure—not annual contract value, annual recurring revenue, revenue recognised or an individual sales quota.</p>
@@ -267,17 +170,6 @@
               <li>Drove the Mexico regulatory licensing and onshoring strategy, aligning the product and operating model to local regulatory requirements.</li>
             </ul></div>
           </div>
-          <details class="case-study-detail">
-            <summary><span>Case study lens</span><span>Problem · Decisions · Execution · Evidence</span></summary>
-            <div class="case-study-grid">
-              <div><b>Product challenge</b><p>Support compliant money movement across regions, entity types and business models, where payer and earner journeys must reflect anti-money laundering, counter-terrorist financing and sanctions requirements.</p></div>
-              <div><b>Strategic choices</b><p>Organise product scope around spender and earner onboarding and payment flows, while adapting the product and operating model to local licensing and regulatory requirements.</p></div>
-              <div><b>Leadership &amp; execution</b><p>Led four product managers and partnered with an engineering organisation of 50+. Drove the Mexico regulatory licensing and onshoring strategy.</p></div>
-              <div><b>Evidence and scale</b><p>Compliance coverage extended across more than $120B in annualised revenue. The Mexico licensing and onshoring strategy identified more than $70M in estimated potential savings; this was not a confirmed realised saving.</p></div>
-            </div>
-          
-            <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's product leadership at Uber, including the $120B+ annualised revenue compliance scope and the estimated Mexico savings. Preserve the metric qualifications.">Ask AI about this case study <span>↗</span></button>
-          </details>
           <div class="work-outcome">
             <div class="outcome-stat"><strong>$120B+</strong><span>Annualised revenue within the scope of Uber’s AML, CTF and sanctions compliance coverage.</span><small>UBER · REGULATORY COVERAGE</small></div>
             <div class="outcome-stat"><strong>$70M+</strong><span>Estimated potential savings from Uber’s Mexico regulatory-licensing and onshoring strategy; not a confirmed realised saving.</span><small>UBER · ESTIMATED COST IMPACT</small></div>
@@ -296,17 +188,6 @@
               <li><strong>Direct Tax turnaround:</strong> Reworked an underperforming PayPal product portfolio, closed regulatory gaps and built a tax reporting platform for the U.S. Internal Revenue Service (IRS) and the Organisation for Economic Co-operation and Development (OECD) regimes.</li>
             </ul></div>
           </div>
-          <details class="case-study-detail">
-            <summary><span>Case study lens</span><span>Problem · Decisions · Execution · Evidence</span></summary>
-            <div class="case-study-grid">
-              <div><b>Product challenge</b><p>Reduce duplicated compliance work across consumer, merchant and acquired-business journeys while adapting to different regulatory requirements and market-entry needs.</p></div>
-              <div><b>Strategic choices</b><p>Productise reusable KYC workflows and compliance capabilities through APIs and Compliance as a Service, with SaaS and on-premise options rather than one-off integrations.</p></div>
-              <div><b>Leadership &amp; execution</b><p>Connected capabilities across Xoom, Venmo, Hyperwallet and Zettle; led EU 5AMLD onboarding redesign, China PBOC onboarding changes and tax-compliance programmes.</p></div>
-              <div><b>Evidence and outcomes</b><p>EU new activations increased 15% year over year after the 5AMLD onboarding redesign. Standardised business onboarding shortened go-to-market timelines by 25%; a Direct Tax Compliance turnaround reduced back-office costs by 15%.</p></div>
-            </div>
-          
-            <button type="button" class="case-study-ask" data-ask-question="Explain how Nilotpal built reusable compliance and onboarding capabilities at PayPal and the outcomes associated with the programmes.">Ask AI about this case study <span>↗</span></button>
-          </details>
           <div class="work-outcome">
             <div class="outcome-stat"><strong>+15%</strong><span>PayPal year-over-year increase in European Union new activations after the 5AMLD onboarding redesign.</span><small>PAYPAL · CUSTOMER ACTIVATION</small></div>
             <div class="outcome-stat"><strong>−25%</strong><span>Shorter PayPal new-market go-to-market timeline through standardised business onboarding.</span><small>PAYPAL · MARKET EXPANSION</small></div>
@@ -324,17 +205,6 @@
             <p>Introduced a Driver Quality Score combining system signals and customer ratings, then made it actionable in ride allocation.</p>
             <p class="work-detail">Connected performance measurement with driver training through a video-based learning and assessment app, supported by feedback adjudication and behavioural interventions.</p>
           </div>
-          <details class="case-study-detail">
-            <summary><span>Case study lens</span><span>Problem · Decisions · Execution · Evidence</span></summary>
-            <div class="case-study-grid">
-              <div><b>Product challenge</b><p>Improve driver quality and consistency by making operational signals and customer feedback actionable in everyday driver and ride-allocation workflows.</p></div>
-              <div><b>Strategic choices</b><p>Combine system signals and customer ratings into a Driver Quality Score and use the score as an input to ride allocation, supported by training and assessment.</p></div>
-              <div><b>Leadership &amp; execution</b><p>Built the driver-quality capability and connected it to video training, assessments, feedback adjudication and behavioural improvement workflows.</p></div>
-              <div><b>Evidence and outcomes</b><p>The programmes were associated with a 90% reduction in duty denials, 60% fewer driver-behaviour complaints and a 30% increase in five-star rides.</p></div>
-            </div>
-          
-            <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's Driver Quality Score and driver-platform product work at Ola, including the documented outcomes.">Ask AI about this case study <span>↗</span></button>
-          </details>
           <div class="work-outcome"><strong>−90%</strong><span>Reduction in driver duty denials at Ola.</span><small>OLA · MARKETPLACE QUALITY</small><strong class="secondary-metric">+30%</strong><span>Increase in five-star rides at Ola; driver-behaviour complaints fell 60%.</span></div>
         </article>
 
@@ -350,17 +220,6 @@
               <li><strong>Recruiter products:</strong> Led the initial minimum viable product (MVP) of Naukri’s Recruitment Management System—an applicant tracking system (ATS)—along with recruiter mobile app development and job-seeker database search for the enterprise Career Site Manager.</li>
             </ul></div>
           </div>
-          <details class="case-study-detail">
-            <summary><span>Case study lens</span><span>Problem · Decisions · Execution · Evidence</span></summary>
-            <div class="case-study-grid">
-              <div><b>Product challenge</b><p>Make mobile job discovery more useful and improve the path from finding a relevant role to applying and keeping a profile current.</p></div>
-              <div><b>Strategic choices</b><p>Invest in recommendations, offline search, behaviour-based notifications, application status and profile-update journeys across Android, iOS and Windows.</p></div>
-              <div><b>Leadership &amp; execution</b><p>Led job-seeker mobile products and the initial MVP of Naukri's Recruitment Management System, including recruiter mobile and enterprise candidate search capabilities.</p></div>
-              <div><b>Evidence and outcomes</b><p>App applications grew 300% year over year; net daily installs rose 58%, organic acquisition 22% and profile updates 40%. App rating improved from 4.2 to 4.3 across 100,000+ ratings.</p></div>
-            </div>
-          
-            <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's mobile product and recruitment technology leadership at Naukri, including the documented app growth outcomes.">Ask AI about this case study <span>↗</span></button>
-          </details>
           <div class="work-outcome">
             <div class="outcome-stat"><strong>+300%</strong><span>Year-over-year growth in job applications from the Naukri app.</span><small>NAUKRI · USER ENGAGEMENT</small></div>
             <div class="outcome-stat"><strong>+58%</strong><span>Year-over-year increase in Naukri net daily app installs, alongside an improved app rating.</span><small>NAUKRI · APP ACQUISITION</small></div>
@@ -396,64 +255,47 @@
       </div>
     </section>
 
-        <section class="section writing-section" id="writing">
+    <section class="section writing-section" id="writing">
       <div class="shell">
-        <div class="section-kicker">06 / WRITING &amp; PERSPECTIVES</div>
+        <div class="section-kicker">05 / WRITING &amp; PERSPECTIVES</div>
         <div class="section-heading">
           <h2>Ideas behind<br><span>the work.</span></h2>
           <p>Notes on enterprise AI, product management and leadership—connecting technology choices to real customer and business problems.</p>
         </div>
-        <div class="writing-filters" role="group" aria-label="Filter writing by topic">
-          <button type="button" class="writing-filter active" data-filter="all" aria-pressed="true">All writing</button>
-          <button type="button" class="writing-filter" data-filter="enterprise-ai" aria-pressed="false">Enterprise AI</button>
-          <button type="button" class="writing-filter" data-filter="product-strategy" aria-pressed="false">Product strategy</button>
-          <span id="writingResultCount" aria-live="polite">5 articles</span>
-        </div>
+
         <div class="writing-grid">
-          <article class="writing-card writing-card-featured" data-category="enterprise-ai">
-            <div class="writing-card-meta"><span>FEATURED ESSAY · LINKEDIN</span><time>SUPERINTELLIGENCE</time></div>
-            <h3><a href="https://www.linkedin.com/pulse/superintelligence-were-talking-isnt-one-building-nilotpal-paul-7mavf/" target="_blank" rel="noopener noreferrer">The Superintelligence We’re Talking About Isn’t the One We’re Building</a></h3>
-            <p>A critical examination of capability, autonomous goal-generation and recursive self-improvement—and whether today’s model architectures provide the continuity and stakes implied by strong claims about superintelligence.</p>
-            <a class="writing-read" href="https://www.linkedin.com/pulse/superintelligence-were-talking-isnt-one-building-nilotpal-paul-7mavf/" target="_blank" rel="noopener noreferrer">Read on LinkedIn <span>↗</span></a>
-          </article>
-          <article class="writing-card" data-category="enterprise-ai">
-            <div class="writing-card-meta"><span>ENTERPRISE AI · LINKEDIN</span><time>REGULATED AI</time></div>
-            <h3><a href="https://www.linkedin.com/pulse/boring-parts-ai-ones-matter-nilotpal-paul-lh9of/" target="_blank" rel="noopener noreferrer">The Boring Parts of AI Are the Ones That Matter</a></h3>
-            <p>Why data lineage, deterministic workflows and human checkpoints are often what make AI useful, trustworthy and deployable in regulated industries.</p>
-            <a class="writing-read" href="https://www.linkedin.com/pulse/boring-parts-ai-ones-matter-nilotpal-paul-lh9of/" target="_blank" rel="noopener noreferrer">Read on LinkedIn <span>↗</span></a>
-          </article>
-          <article class="writing-card" data-category="enterprise-ai">
-            <div class="writing-card-meta"><span>ENTERPRISE AI · MEDIUM</span><time datetime="2025-08-01">AUG 1, 2025 · 11 MIN READ</time></div>
+          <article class="writing-card">
+            <div class="writing-card-meta"><span>ENTERPRISE AI</span><time datetime="2025-08-01">AUG 1, 2025 · 11 MIN READ</time></div>
             <h3><a href="https://medium.com/secret-window/how-to-evaluate-and-select-the-right-llm-for-your-business-a-practical-guide-to-benchmarking-e3dec16eaa9c" target="_blank" rel="noopener noreferrer">How to Evaluate and Select the Right LLM for Your Business</a></h3>
             <p>A practical guide to benchmarking models against business use cases, using evaluation metrics and real-world tests to inform model selection.</p>
             <a class="writing-read" href="https://medium.com/secret-window/how-to-evaluate-and-select-the-right-llm-for-your-business-a-practical-guide-to-benchmarking-e3dec16eaa9c" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
           </article>
-          <article class="writing-card" data-category="enterprise-ai">
-            <div class="writing-card-meta"><span>LIFE SCIENCES AI · MEDIUM</span><time datetime="2025-07-19">JUL 19, 2025 · 5 MIN READ</time></div>
-            <h3><a href="https://medium.com/secret-window/photo-by-karlis-reimanis-on-unsplash-6007598dafea" target="_blank" rel="noopener noreferrer">RAG vs. Fine-Tuned LLMs in Life Sciences</a></h3>
-            <p>Explores how retrieval and fine-tuning can complement each other across clinical operations, medical information and commercial use cases.</p>
-            <a class="writing-read" href="https://medium.com/secret-window/photo-by-karlis-reimanis-on-unsplash-6007598dafea" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
-          </article>
-          <article class="writing-card" data-category="product-strategy">
-            <div class="writing-card-meta"><span>PRODUCT STRATEGY · MEDIUM</span><time datetime="2025-07-26">JUL 26, 2025 · 5 MIN READ</time></div>
+
+          <article class="writing-card">
+            <div class="writing-card-meta"><span>PRODUCT STRATEGY</span><time datetime="2025-07-26">JUL 26, 2025 · 5 MIN READ</time></div>
             <h3><a href="https://medium.com/secret-window/escaping-the-build-trap-by-melissa-perri-6265d7e8f699" target="_blank" rel="noopener noreferrer">Your Product Team Is Probably Doing It Wrong — Here’s Why</a></h3>
             <p>A reflection on <em>Escaping the Build Trap</em> and why product teams should organise around customer and business outcomes, not simply feature delivery.</p>
             <a class="writing-read" href="https://medium.com/secret-window/escaping-the-build-trap-by-melissa-perri-6265d7e8f699" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
           </article>
+
+          <article class="writing-card">
+            <div class="writing-card-meta"><span>LIFE SCIENCES AI</span><time datetime="2025-07-19">JUL 19, 2025 · 5 MIN READ</time></div>
+            <h3><a href="https://medium.com/secret-window/photo-by-karlis-reimanis-on-unsplash-6007598dafea" target="_blank" rel="noopener noreferrer">RAG vs. Fine-Tuned LLMs in Life Sciences</a></h3>
+            <p>Explores how retrieval and fine-tuning can complement each other across clinical operations, medical information and commercial use cases.</p>
+            <a class="writing-read" href="https://medium.com/secret-window/photo-by-karlis-reimanis-on-unsplash-6007598dafea" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
+          </article>
         </div>
+
         <div class="writing-footer">
-          <p>Long-form writing across <strong>Secret Window on Medium</strong> and LinkedIn.</p>
-          <div class="writing-footer-links">
-            <a class="text-link" href="https://medium.com/secret-window" target="_blank" rel="noopener noreferrer">Explore Secret Window <span>↗</span></a>
-            <a class="text-link" href="https://www.linkedin.com/in/nilotpalp/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn <span>↗</span></a>
-          </div>
+          <p>Published in <strong>Secret Window</strong> on Medium.</p>
+          <a class="text-link" href="https://medium.com/secret-window" target="_blank" rel="noopener noreferrer">Explore all writing <span>↗</span></a>
         </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="shell contact-inner">
-        <div class="section-kicker">07 / CONTACT</div>
+        <div class="section-kicker">06 / CONTACT</div>
         <h2>Have a complex<br>product problem<br><span>worth solving?</span></h2>
         <div class="contact-bottom">
           <p>I’m interested in conversations around enterprise AI, platform products and product leadership.</p>
@@ -469,8 +311,6 @@
   <footer class="site-footer">
     <div class="shell footer-inner"><a class="footer-brand" href="#home">Nilotpal Paul<span>.</span></a><span>PRODUCT LEADER · ENTERPRISE AI · PLATFORMS</span><span>© <span id="year"></span></span></div>
   </footer>
-
-  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top" hidden><span aria-hidden="true">↑</span></button>
 
   <div class="ask-agent-root">
     <button class="ask-agent-launcher" id="askAgentLauncher" type="button" aria-haspopup="dialog" aria-controls="askAgentPanel" aria-expanded="false">
@@ -494,14 +334,13 @@
 
       <div class="ask-agent-messages" id="askAgentMessages" aria-live="polite" aria-relevant="additions">
         <div class="ask-agent-message assistant">
-          <div class="ask-agent-bubble">Welcome. I can help you explore Nilotpal's product leadership, AI work and platform experience. Choose a perspective below or ask your own question. Answers are grounded in the public professional portfolio.</div>
+          <div class="ask-agent-bubble">Hi! I can help you explore Nilotpal's product leadership experience across enterprise AI, life sciences, fintech, payments, compliance and recruitment technology. What would you like to know?</div>
         </div>
-        <div class="ask-agent-start" id="askAgentSuggestions">
-          <span class="ask-agent-start-label">EXPLORE BY PERSPECTIVE</span>
-          <button type="button" data-question="Assess Nilotpal's fit for a Director, Senior Director or VP Product role. Use verified evidence from his career and distinguish direct experience from transferable experience."><span>01</span><strong>Recruiter / hiring leader</strong><small>Role fit, scope and leadership evidence</small><b>Explore <i>↗</i></b></button>
-          <button type="button" data-question="Walk me through Nilotpal's enterprise AI product strategy, including Life Sciences Cloud, Agentforce, clinical development and HCP engagement."><span>02</span><strong>Enterprise AI leader</strong><small>AI products, agents and governance</small><b>Explore <i>↗</i></b></button>
-          <button type="button" data-question="Explain Nilotpal's platform product leadership at PayPal and Uber, with emphasis on global scale, compliance and reusable infrastructure."><span>03</span><strong>Platform / fintech leader</strong><small>Payments, onboarding and compliance</small><b>Explore <i>↗</i></b></button>
-          <button type="button" data-question="How does Nilotpal approach product strategy, execution, team leadership and cross-functional influence? Use concrete examples."><span>04</span><strong>Product peer</strong><small>Product judgement and leadership philosophy</small><b>Explore <i>↗</i></b></button>
+        <div class="ask-agent-suggestions" id="askAgentSuggestions">
+          <button type="button" data-question="Tell me about Nilotpal's product leadership experience.">Product leadership</button>
+          <button type="button" data-question="What AI and agentic products has Nilotpal worked on?">AI &amp; agents</button>
+          <button type="button" data-question="What recruitment technology and ATS experience does Nilotpal bring from Naukri?">ATS &amp; recruitment tech</button>
+          <button type="button" data-question="How is Nilotpal's experience relevant to a Director or VP Product role?">Role fit</button>
         </div>
       </div>
 
@@ -519,7 +358,6 @@
     </section>
   </div>
 
-  <script src="playground.js"></script>
   <script src="script.js"></script>
   <script src="assistant.js"></script>
 </body>
