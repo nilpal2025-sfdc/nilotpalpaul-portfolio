@@ -20,7 +20,11 @@ This repository is updated in named, reversible milestones. Each implementation 
 | 6 | `db07157edb6c99cd9c9092ae118503b57b2c5e80` | Refine case studies into challenge, strategic choices, leadership/execution and evidence. |
 | 7 | `ea92d362afb63dfc1f80469833c4cbfd3b9563b3` | Record the implementation ledger and initial rollback instructions. |
 | 8 | `6ef2efe86e99bbe7694c854023f3a96066b5df2a` | Restore contextual Ask Nilotpal entry points across all five case studies. |
-| 9 | `PENDING` | Record the final ledger and rollback sequence. |
+| 9 | `8cef5d37d067c548409f8577ed6b1322acb41199` | Record the final milestone ledger and rollback sequence. |
+
+## Registry maintenance
+
+The registry's final correction is committed immediately after milestone 9. Its exact commit SHA is the latest `MILESTONES.md` update on `main`; this avoids a self-referential commit hash inside the file. The complete branch history remains the source of truth.
 
 ## Rollback guidance
 
