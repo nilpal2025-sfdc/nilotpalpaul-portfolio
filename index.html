@@ -159,6 +159,7 @@
                 <option value="medical">A medical information follow-up</option>
               </select>
               <button type="button" class="button button-primary playground-run" id="runHcpDemo">Generate example briefing <span>↗</span></button>
+              <button type="button" class="playground-ask" data-ask-question="How would Nilotpal design an enterprise HCP visit-preparation agent with context, governance and human review?">Discuss the product design with Ask Nilotpal ↗</button>
             </div>
             <div class="playground-result" id="hcpResult" aria-live="polite">
               <div class="playground-result-placeholder"><span>01</span><strong>Your briefing will appear here.</strong><p>Choose a scenario and generate an illustrative output to see how context can be organised for human review.</p></div>
@@ -176,6 +177,7 @@
                 <option value="experience">Relevant trial experience</option>
               </select>
               <button type="button" class="button button-primary playground-run" id="runSiteDemo">Compare fictional sites <span>↗</span></button>
+              <button type="button" class="playground-ask" data-ask-question="How would Nilotpal approach an AI-assisted clinical site-selection product, including data quality, explainability and human decision-making?">Discuss the product design with Ask Nilotpal ↗</button>
             </div>
             <div class="playground-result" id="siteResult" aria-live="polite">
               <div class="playground-result-placeholder"><span>02</span><strong>Your comparison will appear here.</strong><p>Choose an evaluation priority and compare synthetic site profiles. No actual sites or patient records are used.</p></div>
@@ -243,6 +245,7 @@
               <div><b>Leadership focus</b><p>Lead product strategy across AI-powered candidate matching, Site Selection &amp; Activation, HCP intelligence and voice-based field engagement. Shape capabilities around Agentforce, connected data and responsible enterprise AI considerations.</p></div>
               <div><b>Evidence and scale</b><p>The broader Life Sciences Cloud portfolio represents $480M in three-year total contract value across 100+ customers. This is portfolio-level commercial context, not an individual product's recognised revenue or a personal sales result.</p></div>
             </div>
+                      <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's product leadership approach at Salesforce, including the AI and life sciences context. Use only verified portfolio details.">Ask AI about this case study <span>↗</span></button>
           </details>
           <div class="work-outcome salesforce-proof">
             <div class="outcome-stat"><strong>$480M</strong><span>Salesforce Life Sciences Cloud portfolio: total contract value over three years, across 100+ customers.</span><small>PORTFOLIO SCALE · SALESFORCE</small></div>
@@ -268,6 +271,7 @@
               <div><b>Leadership focus</b><p>Led product work spanning spender and earner onboarding, payment flows and regulatory licensing strategy. Coordinated four product managers and partnered with an engineering organisation of 50+.</p></div>
               <div><b>Evidence and scale</b><p>Compliance coverage extended across more than $120B in annualised revenue. The Mexico licensing and onshoring strategy identified more than $70M in estimated potential savings; this was not a confirmed realised saving.</p></div>
             </div>
+                      <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's product leadership at Uber, including the $120B+ annualised revenue compliance scope and the estimated Mexico savings. Preserve the metric qualifications.">Ask AI about this case study <span>↗</span></button>
           </details>
           <div class="work-outcome">
             <div class="outcome-stat"><strong>$120B+</strong><span>Annualised revenue within the scope of Uber’s AML, CTF and sanctions compliance coverage.</span><small>UBER · REGULATORY COVERAGE</small></div>
@@ -294,6 +298,7 @@
               <div><b>Leadership focus</b><p>Productised reusable KYC workflows and compliance capabilities through APIs and Compliance as a Service, with SaaS and on-premise options. Connected capabilities across Xoom, Venmo, Hyperwallet and Zettle.</p></div>
               <div><b>Evidence and outcomes</b><p>EU new activations increased 15% year over year after the 5AMLD onboarding redesign. Standardised business onboarding shortened go-to-market timelines by 25%; a Direct Tax Compliance turnaround reduced back-office costs by 15%.</p></div>
             </div>
+                      <button type="button" class="case-study-ask" data-ask-question="Explain how Nilotpal built reusable compliance and onboarding capabilities at PayPal and the outcomes associated with the programmes.">Ask AI about this case study <span>↗</span></button>
           </details>
           <div class="work-outcome">
             <div class="outcome-stat"><strong>+15%</strong><span>PayPal year-over-year increase in European Union new activations after the 5AMLD onboarding redesign.</span><small>PAYPAL · CUSTOMER ACTIVATION</small></div>
@@ -319,6 +324,7 @@
               <div><b>Leadership focus</b><p>Built a Driver Quality Score using system signals and customer ratings, integrated quality signals into ride allocation, and connected training, assessment and feedback workflows.</p></div>
               <div><b>Evidence and outcomes</b><p>The programmes were associated with a 90% reduction in duty denials, 60% fewer driver-behaviour complaints and a 30% increase in five-star rides.</p></div>
             </div>
+                      <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's Driver Quality Score and driver-platform product work at Ola, including the documented outcomes.">Ask AI about this case study <span>↗</span></button>
           </details>
           <div class="work-outcome"><strong>−90%</strong><span>Reduction in driver duty denials at Ola.</span><small>OLA · MARKETPLACE QUALITY</small><strong class="secondary-metric">+30%</strong><span>Increase in five-star rides at Ola; driver-behaviour complaints fell 60%.</span></div>
         </article>
@@ -342,6 +348,7 @@
               <div><b>Leadership focus</b><p>Led job-seeker mobile products across Android, iOS and Windows, including recommendations, offline search, behaviour-based notifications and application journeys. Also led the initial MVP of Naukri's recruiter and ATS products.</p></div>
               <div><b>Evidence and outcomes</b><p>App applications grew 300% year over year; net daily installs rose 58%, organic acquisition 22% and profile updates 40%. App rating improved from 4.2 to 4.3 across 100,000+ ratings.</p></div>
             </div>
+                      <button type="button" class="case-study-ask" data-ask-question="Explain Nilotpal's mobile product and recruitment technology leadership at Naukri, including the documented app growth outcomes.">Ask AI about this case study <span>↗</span></button>
           </details>
           <div class="work-outcome">
             <div class="outcome-stat"><strong>+300%</strong><span>Year-over-year growth in job applications from the Naukri app.</span><small>NAUKRI · USER ENGAGEMENT</small></div>
@@ -457,13 +464,14 @@
 
       <div class="ask-agent-messages" id="askAgentMessages" aria-live="polite" aria-relevant="additions">
         <div class="ask-agent-message assistant">
-          <div class="ask-agent-bubble">Hi! I can help you explore Nilotpal's product leadership experience across enterprise AI, life sciences, fintech, payments, compliance and recruitment technology. What would you like to know?</div>
+          <div class="ask-agent-bubble">Welcome. I can help you explore Nilotpal's product leadership, AI work and platform experience. Choose a perspective below or ask your own question. Answers are grounded in the public professional portfolio.</div>
         </div>
-        <div class="ask-agent-suggestions" id="askAgentSuggestions">
-          <button type="button" data-question="Tell me about Nilotpal's product leadership experience.">Product leadership</button>
-          <button type="button" data-question="What AI and agentic products has Nilotpal worked on?">AI &amp; agents</button>
-          <button type="button" data-question="What recruitment technology and ATS experience does Nilotpal bring from Naukri?">ATS &amp; recruitment tech</button>
-          <button type="button" data-question="How is Nilotpal's experience relevant to a Director or VP Product role?">Role fit</button>
+        <div class="ask-agent-start" id="askAgentSuggestions">
+          <span class="ask-agent-start-label">EXPLORE BY PERSPECTIVE</span>
+          <button type="button" data-question="Assess Nilotpal's fit for a Director, Senior Director or VP Product role. Use verified evidence from his career and distinguish direct experience from transferable experience."><span>01</span><strong>Recruiter / hiring leader</strong><small>Role fit, scope and leadership evidence</small><b>Explore <i>↗</i></b></button>
+          <button type="button" data-question="Walk me through Nilotpal's enterprise AI product strategy, including Life Sciences Cloud, Agentforce, clinical development and HCP engagement."><span>02</span><strong>Enterprise AI leader</strong><small>AI products, agents and governance</small><b>Explore <i>↗</i></b></button>
+          <button type="button" data-question="Explain Nilotpal's platform product leadership at PayPal and Uber, with emphasis on global scale, compliance and reusable infrastructure."><span>03</span><strong>Platform / fintech leader</strong><small>Payments, onboarding and compliance</small><b>Explore <i>↗</i></b></button>
+          <button type="button" data-question="How does Nilotpal approach product strategy, execution, team leadership and cross-functional influence? Use concrete examples."><span>04</span><strong>Product peer</strong><small>Product judgement and leadership philosophy</small><b>Explore <i>↗</i></b></button>
         </div>
       </div>
 

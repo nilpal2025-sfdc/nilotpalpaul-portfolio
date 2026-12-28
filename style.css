@@ -483,3 +483,23 @@ a{color:inherit}
  .demo-site-row{grid-template-columns:70px minmax(0,1fr)}
  .demo-site-row em{grid-column:2;justify-self:start}
 }
+
+
+/* Milestone 4 — guided Ask Nilotpal experience */
+.ask-agent-start{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.ask-agent-start-label{grid-column:1/-1;font:7px var(--mono);letter-spacing:.85px;color:#8a90a1;margin:2px 0 3px}
+.ask-agent-start button{display:flex;flex-direction:column;align-items:flex-start;min-height:103px;padding:10px 11px;border:1px solid #e1e4ed;border-radius:9px;background:#fff;color:#30364a;text-align:left;cursor:pointer;transition:border-color .18s ease,background .18s ease}
+.ask-agent-start button:hover{border-color:#aeb2dc;background:#fafaff}
+.ask-agent-start button>span{font:7px var(--mono);color:#7379c7}
+.ask-agent-start button strong{font:700 10px var(--display);margin:6px 0 3px}
+.ask-agent-start button small{font:8px/1.45 var(--sans);color:#858b99}
+.ask-agent-start button b{display:flex;gap:5px;align-items:center;margin-top:auto;padding-top:7px;font:700 8px var(--sans);color:#555bb0}
+.ask-agent-start button i{font-style:normal}
+.case-study-ask,.playground-ask{display:inline-flex;align-items:center;gap:7px;border:0;background:transparent;padding:9px 0 11px;color:var(--accent-dark);font:700 9px var(--sans);cursor:pointer}
+.case-study-ask:hover,.playground-ask:hover{text-decoration:underline;text-underline-offset:3px}
+.playground-ask{font-size:9px;margin-top:3px}
+@media(max-width:600px){
+ .ask-agent-start{grid-template-columns:1fr}
+ .ask-agent-start button{min-height:0;padding:10px}
+ .ask-agent-start button b{padding-top:5px}
+}

@@ -121,6 +121,14 @@
     button.addEventListener("click", () => sendQuestion(button.dataset.question));
   });
 
+
+  document.addEventListener("click", event => {
+    const target = event.target instanceof Element ? event.target.closest("[data-ask-question]") : null;
+    if (!target) return;
+    event.preventDefault();
+    sendQuestion(target.dataset.askQuestion);
+  });
+
   document.addEventListener("keydown", event => {
     if (event.key === "Escape" && !panel.hidden) closePanel();
   });
