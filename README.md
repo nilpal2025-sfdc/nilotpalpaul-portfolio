@@ -13,6 +13,17 @@ Open `index.html` in a browser.
 The project site URL will be:
 https://nilpal2025-sfdc.github.io/nilotpalpaul-portfolio/
 
+## Case studies covered
+
+The selected-work section highlights:
+- Salesforce Life Sciences Cloud: enterprise AI and a portfolio representing $480M in three-year TCV.
+- Uber: global AML/CTF and sanctions compliance, spender/earner onboarding, and regulatory strategy.
+- PayPal: Compliance as a Service, acquisition integrations, customer onboarding, tax reporting and regulatory remediation.
+- Ola: Driver Quality Score, ride-allocation signals and driver training.
+- Naukri: mobile job discovery, recommendations, acquisition and engagement, plus recruiter products.
+
+Project metrics are presented with their programme context and should not be interpreted as company-wide results unless explicitly stated.
+
 ## Files
 - `index.html` — page content and structure
 - `style.css` — responsive visual styling
