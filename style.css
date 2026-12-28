@@ -381,3 +381,119 @@ a{color:inherit}
  .writing-card p{font-size:10px;margin-bottom:16px}
  .writing-footer{align-items:flex-start;flex-direction:column;gap:9px;margin-top:17px}
 }
+
+
+/* Typography accessibility pass — improve readability without changing the visual identity. */
+body{font-size:16px}
+.nav-links a{font-size:14px}
+.eyebrow,.section-kicker{font-size:11px;letter-spacing:1.2px}
+.button{font-size:14px}
+.text-link{font-size:14px}
+.hero-location{font-size:10px}
+.hero-photo figcaption{font-size:10px}
+.proof-item span{font-size:13px;line-height:1.6}
+.proof-footnote{font-size:11px;line-height:1.6}
+.company-strip-inner>span{font-size:10px}
+.about-copy p{font-size:15px;line-height:1.8}
+.expertise-row span{font-size:10px}
+.expertise-row p{font-size:13px;line-height:1.7}
+.approach-intro{font-size:16px;line-height:1.75}
+.approach-grid article>span{font-size:10px}
+.approach-grid p{font-size:13px;line-height:1.75}
+.section-heading>p{font-size:15px;line-height:1.7}
+.experience-item time{font-size:10px}
+.experience-item span{font-size:14px;line-height:1.55}
+.earlier-experience>span{font-size:10px}
+.earlier-experience p{font-size:13px;line-height:1.75}
+.work-number{font-size:10px}
+.work-meta>div strong,.work-item .work-meta>div strong{font-size:14px}
+.work-meta small{font-size:10px;letter-spacing:.45px}
+.work-domain{font-size:9px;letter-spacing:.65px}
+.work-main p{font-size:14px;line-height:1.8}
+.work-main .work-detail{font-size:13px;line-height:1.75}
+.outcome-stat span{font-size:12px;line-height:1.65}
+.outcome-stat small{font-size:9px;letter-spacing:.65px}
+.outcome-context{font-size:12px;line-height:1.7}
+.work-note{font-size:12px;line-height:1.65}
+.delivery-block h4{font-size:10px}
+.delivery-block li{font-size:13px;line-height:1.75}
+.salesforce-domain-head>span{font-size:10px}
+.salesforce-domain-head p{font-size:12px;line-height:1.7}
+.salesforce-domain-head h4{font-size:16px}
+.salesforce-capability strong{font-size:13px;line-height:1.6}
+.salesforce-capability p{font-size:12px;line-height:1.75}
+.contact-bottom>p{font-size:15px;line-height:1.75}
+.footer-inner>span{font-size:9px;letter-spacing:.65px}
+.acronym-glossary summary{font-size:14px}
+.acronym-glossary dt{font-size:12px}
+.acronym-glossary dd{font-size:13px;line-height:1.65}
+.writing-card-meta span{font-size:10px}
+.writing-card-meta time{font-size:9px}
+.writing-card p{font-size:13px;line-height:1.75}
+.writing-read{font-size:12px}
+.writing-footer p{font-size:12px;line-height:1.7}
+.ask-agent-disclosure{font-size:11px;line-height:1.6}
+.ask-agent-bubble{font-size:14px;line-height:1.7}
+.ask-agent-suggestions button{font-size:11px}
+.ask-agent-form textarea{font-size:14px;line-height:1.55}
+.ask-agent-footer{font-size:10px;line-height:1.5}
+
+/* Larger screens retain comfortable line lengths; mobile gets a stronger minimum size. */
+@media(max-width:760px){
+ .nav-links a{font-size:15px}
+ .eyebrow,.section-kicker{font-size:10px;letter-spacing:1px}
+ .button,.text-link{font-size:14px}
+ .hero-location{font-size:9px;letter-spacing:.7px}
+ .hero-photo figcaption{font-size:9px}
+ .proof-item span{font-size:12px;line-height:1.6}
+ .proof-footnote{font-size:10px;line-height:1.6}
+ .company-strip-inner>span{font-size:9px}
+ .about-copy p{font-size:14px;line-height:1.8}
+ .expertise-row span{font-size:10px}
+ .expertise-row p{font-size:13px}
+ .approach-intro{font-size:14px}
+ .approach-grid article>span{font-size:10px}
+ .approach-grid p{font-size:13px;line-height:1.75}
+ .section-heading>p{font-size:14px;line-height:1.7}
+ .experience-item time{font-size:10px}
+ .experience-item span{font-size:13px}
+ .earlier-experience>span{font-size:10px}
+ .earlier-experience p{font-size:13px}
+ .work-number{font-size:10px}
+ .work-meta>div strong,.work-item .work-meta>div strong{font-size:13px}
+ .work-meta small{font-size:10px}
+ .work-domain{font-size:9px}
+ .work-main p{font-size:14px;line-height:1.75}
+ .work-main .work-detail{font-size:13px}
+ .outcome-stat span,.salesforce-proof .outcome-stat span{font-size:12px;line-height:1.6}
+ .outcome-stat small,.salesforce-proof .outcome-stat small{font-size:9px}
+ .outcome-context{font-size:12px}
+ .work-note{font-size:11px}
+ .delivery-block h4{font-size:10px}
+ .delivery-block li{font-size:13px;line-height:1.75}
+ .salesforce-domain-head>span{font-size:10px}
+ .salesforce-domain-head h4{font-size:15px}
+ .salesforce-domain-head p,.salesforce-capability p{font-size:12px;line-height:1.7}
+ .salesforce-capability strong{font-size:13px}
+ .contact-bottom>p{font-size:14px}
+ .footer-inner>span{font-size:8px}
+ .acronym-glossary summary{font-size:13px}
+ .acronym-glossary dt{font-size:11px}
+ .acronym-glossary dd{font-size:12px;line-height:1.65}
+ .writing-card-meta span{font-size:9px}
+ .writing-card-meta time{font-size:9px}
+ .writing-card p{font-size:13px;line-height:1.7}
+ .writing-read{font-size:12px}
+ .writing-footer p{font-size:12px}
+ .ask-agent-disclosure{font-size:11px}
+ .ask-agent-bubble{font-size:13px}
+ .ask-agent-suggestions button{font-size:11px}
+ .ask-agent-form textarea{font-size:14px}
+ .ask-agent-footer{font-size:9px}
+}
+@media(max-width:380px){
+ .hero-location{font-size:8px}
+ .proof-item span{font-size:11.5px}
+ .work-main p{font-size:13px}
+ .delivery-block li{font-size:12.5px}
+}
