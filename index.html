@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="Nilotpal Paul home">Nilotpal Paul<span>.</span></a>
@@ -200,11 +201,11 @@
           <p>From consumer products and global financial infrastructure to enterprise AI.</p>
         </div>
         <div class="experience-list">
-          <article class="experience-item"><time>JAN 2024 — PRESENT</time><div class="experience-info"><div class="experience-company"><img class="experience-logo salesforce-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Salesforce.com_logo.svg" alt="Salesforce logo" loading="lazy" decoding="async"><strong>Salesforce</strong></div><span>Senior Director, Product Management · Life Sciences Cloud</span></div></article>
-          <article class="experience-item"><time>JAN 2023 — JAN 2024</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/58/Uber_logo_2018.svg" alt="Uber logo" loading="lazy" decoding="async"><strong>Uber</strong></div><span>Group Product Manager · Financial Products & Payment Compliance</span></div></article>
-          <article class="experience-item"><time>JUL 2017 — DEC 2022</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c6/PayPal_2024.svg" alt="PayPal logo" loading="lazy" decoding="async"><strong>PayPal</strong></div><span>Group Product Manager · Global Compliance & Customer Onboarding</span></div></article>
-          <article class="experience-item"><time>DEC 2016 — JUL 2017</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Ola_Cabs_logo.svg" alt="Ola logo" loading="lazy" decoding="async"><strong>Ola</strong></div><span>Associate Director, Product Management · Driver Platform</span></div></article>
-          <article class="experience-item"><time>MAY 2013 — NOV 2016</time><div class="experience-info"><div class="experience-company"><img class="experience-logo naukri-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Naukri.png" alt="Naukri.com logo" loading="lazy" decoding="async"><strong>Naukri.com</strong></div><span>Assistant Vice President (AVP), Product · Mobile & Job Seeker Experience</span></div></article>
+          <article class="experience-item"><time>JAN 2024 — PRESENT</time><div class="experience-info"><div class="experience-company"><img class="experience-logo salesforce-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Salesforce.com_logo.svg" alt="Salesforce logo" loading="lazy" decoding="async"><strong>Salesforce</strong></div><span>Senior Director, Product Management · Life Sciences Cloud</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Product strategy across Clinical Development and Customer Engagement in Life Sciences Cloud.</li><li>AI-enabled candidate matching, Site Selection &amp; Activation, HCP intelligence and voice-based field engagement.</li><li>Product considerations spanning Agentforce, Data Cloud, predictive intelligence and regulated enterprise environments.</li></ul></details></div></article>
+          <article class="experience-item"><time>JAN 2023 — JAN 2024</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/58/Uber_logo_2018.svg" alt="Uber logo" loading="lazy" decoding="async"><strong>Uber</strong></div><span>Group Product Manager · Financial Products & Payment Compliance</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Global financial products, payment compliance, spender and earner onboarding, and payment flows.</li><li>Led four product managers and partnered with an engineering organisation of 50+.</li><li>Drove product work for AML/CTF, sanctions and Mexico regulatory licensing/onshoring strategy.</li></ul></details></div></article>
+          <article class="experience-item"><time>JUL 2017 — DEC 2022</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c6/PayPal_2024.svg" alt="PayPal logo" loading="lazy" decoding="async"><strong>PayPal</strong></div><span>Group Product Manager · Global Compliance & Customer Onboarding</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Global compliance and customer-onboarding platforms across consumer and merchant journeys.</li><li>Reusable KYC workflows, APIs and Compliance as a Service, with SaaS and on-premise capabilities.</li><li>Integrated Xoom, Venmo, Hyperwallet and Zettle; delivered onboarding and tax-compliance programmes across markets.</li></ul></details></div></article>
+          <article class="experience-item"><time>DEC 2016 — JUL 2017</time><div class="experience-info"><div class="experience-company"><img class="experience-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Ola_Cabs_logo.svg" alt="Ola logo" loading="lazy" decoding="async"><strong>Ola</strong></div><span>Associate Director, Product Management · Driver Platform</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Driver Quality Score based on operational signals and customer ratings.</li><li>Integrated driver-quality signals into ride allocation and connected training, assessment and feedback workflows.</li><li>Outcomes included fewer duty denials and driver-behaviour complaints, and more five-star rides.</li></ul></details></div></article>
+          <article class="experience-item"><time>MAY 2013 — NOV 2016</time><div class="experience-info"><div class="experience-company"><img class="experience-logo naukri-logo" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Naukri.png" alt="Naukri.com logo" loading="lazy" decoding="async"><strong>Naukri.com</strong></div><span>Assistant Vice President (AVP), Product · Mobile & Job Seeker Experience</span><details class="experience-expand"><summary>Scope &amp; selected contributions</summary><ul><li>Job-seeker mobile products across Android, iOS and Windows, including discovery, recommendations and engagement.</li><li>Offline search, behaviour-based notifications, application status and profile-update experiences.</li><li>Led the initial MVP of Naukri's Recruitment Management System and recruiter mobile capabilities.</li></ul></details></div></article>
         </div>
         <div class="earlier-experience"><span>EARLIER FOUNDATION</span><p>Analytics and engineering roles at Wunderman, Target, Trilogy and ANZ (2007–2011). MBA, Faculty of Management Studies, University of Delhi.</p></div>
       </div>
@@ -385,40 +386,57 @@
       </div>
     </section>
 
-    <section class="section writing-section" id="writing">
+        <section class="section writing-section" id="writing">
       <div class="shell">
         <div class="section-kicker">06 / WRITING &amp; PERSPECTIVES</div>
         <div class="section-heading">
           <h2>Ideas behind<br><span>the work.</span></h2>
           <p>Notes on enterprise AI, product management and leadership—connecting technology choices to real customer and business problems.</p>
         </div>
-
+        <div class="writing-filters" role="group" aria-label="Filter writing by topic">
+          <button type="button" class="writing-filter active" data-filter="all" aria-pressed="true">All writing</button>
+          <button type="button" class="writing-filter" data-filter="enterprise-ai" aria-pressed="false">Enterprise AI</button>
+          <button type="button" class="writing-filter" data-filter="product-strategy" aria-pressed="false">Product strategy</button>
+          <span id="writingResultCount" aria-live="polite">5 articles</span>
+        </div>
         <div class="writing-grid">
-          <article class="writing-card">
-            <div class="writing-card-meta"><span>ENTERPRISE AI</span><time datetime="2025-08-01">AUG 1, 2025 · 11 MIN READ</time></div>
+          <article class="writing-card writing-card-featured" data-category="enterprise-ai">
+            <div class="writing-card-meta"><span>FEATURED ESSAY · LINKEDIN</span><time>SUPERINTELLIGENCE</time></div>
+            <h3><a href="https://www.linkedin.com/pulse/superintelligence-were-talking-isnt-one-building-nilotpal-paul-7mavf/" target="_blank" rel="noopener noreferrer">The Superintelligence We’re Talking About Isn’t the One We’re Building</a></h3>
+            <p>A critical examination of capability, autonomous goal-generation and recursive self-improvement—and whether today’s model architectures provide the continuity and stakes implied by strong claims about superintelligence.</p>
+            <a class="writing-read" href="https://www.linkedin.com/pulse/superintelligence-were-talking-isnt-one-building-nilotpal-paul-7mavf/" target="_blank" rel="noopener noreferrer">Read on LinkedIn <span>↗</span></a>
+          </article>
+          <article class="writing-card" data-category="enterprise-ai">
+            <div class="writing-card-meta"><span>ENTERPRISE AI · LINKEDIN</span><time>REGULATED AI</time></div>
+            <h3><a href="https://www.linkedin.com/pulse/boring-parts-ai-ones-matter-nilotpal-paul-lh9of/" target="_blank" rel="noopener noreferrer">The Boring Parts of AI Are the Ones That Matter</a></h3>
+            <p>Why data lineage, deterministic workflows and human checkpoints are often what make AI useful, trustworthy and deployable in regulated industries.</p>
+            <a class="writing-read" href="https://www.linkedin.com/pulse/boring-parts-ai-ones-matter-nilotpal-paul-lh9of/" target="_blank" rel="noopener noreferrer">Read on LinkedIn <span>↗</span></a>
+          </article>
+          <article class="writing-card" data-category="enterprise-ai">
+            <div class="writing-card-meta"><span>ENTERPRISE AI · MEDIUM</span><time datetime="2025-08-01">AUG 1, 2025 · 11 MIN READ</time></div>
             <h3><a href="https://medium.com/secret-window/how-to-evaluate-and-select-the-right-llm-for-your-business-a-practical-guide-to-benchmarking-e3dec16eaa9c" target="_blank" rel="noopener noreferrer">How to Evaluate and Select the Right LLM for Your Business</a></h3>
             <p>A practical guide to benchmarking models against business use cases, using evaluation metrics and real-world tests to inform model selection.</p>
             <a class="writing-read" href="https://medium.com/secret-window/how-to-evaluate-and-select-the-right-llm-for-your-business-a-practical-guide-to-benchmarking-e3dec16eaa9c" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
           </article>
-
-          <article class="writing-card">
-            <div class="writing-card-meta"><span>PRODUCT STRATEGY</span><time datetime="2025-07-26">JUL 26, 2025 · 5 MIN READ</time></div>
-            <h3><a href="https://medium.com/secret-window/escaping-the-build-trap-by-melissa-perri-6265d7e8f699" target="_blank" rel="noopener noreferrer">Your Product Team Is Probably Doing It Wrong — Here’s Why</a></h3>
-            <p>A reflection on <em>Escaping the Build Trap</em> and why product teams should organise around customer and business outcomes, not simply feature delivery.</p>
-            <a class="writing-read" href="https://medium.com/secret-window/escaping-the-build-trap-by-melissa-perri-6265d7e8f699" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
-          </article>
-
-          <article class="writing-card">
-            <div class="writing-card-meta"><span>LIFE SCIENCES AI</span><time datetime="2025-07-19">JUL 19, 2025 · 5 MIN READ</time></div>
+          <article class="writing-card" data-category="enterprise-ai">
+            <div class="writing-card-meta"><span>LIFE SCIENCES AI · MEDIUM</span><time datetime="2025-07-19">JUL 19, 2025 · 5 MIN READ</time></div>
             <h3><a href="https://medium.com/secret-window/photo-by-karlis-reimanis-on-unsplash-6007598dafea" target="_blank" rel="noopener noreferrer">RAG vs. Fine-Tuned LLMs in Life Sciences</a></h3>
             <p>Explores how retrieval and fine-tuning can complement each other across clinical operations, medical information and commercial use cases.</p>
             <a class="writing-read" href="https://medium.com/secret-window/photo-by-karlis-reimanis-on-unsplash-6007598dafea" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
           </article>
+          <article class="writing-card" data-category="product-strategy">
+            <div class="writing-card-meta"><span>PRODUCT STRATEGY · MEDIUM</span><time datetime="2025-07-26">JUL 26, 2025 · 5 MIN READ</time></div>
+            <h3><a href="https://medium.com/secret-window/escaping-the-build-trap-by-melissa-perri-6265d7e8f699" target="_blank" rel="noopener noreferrer">Your Product Team Is Probably Doing It Wrong — Here’s Why</a></h3>
+            <p>A reflection on <em>Escaping the Build Trap</em> and why product teams should organise around customer and business outcomes, not simply feature delivery.</p>
+            <a class="writing-read" href="https://medium.com/secret-window/escaping-the-build-trap-by-melissa-perri-6265d7e8f699" target="_blank" rel="noopener noreferrer">Read on Medium <span>↗</span></a>
+          </article>
         </div>
-
         <div class="writing-footer">
-          <p>Published in <strong>Secret Window</strong> on Medium.</p>
-          <a class="text-link" href="https://medium.com/secret-window" target="_blank" rel="noopener noreferrer">Explore all writing <span>↗</span></a>
+          <p>Long-form writing across <strong>Secret Window on Medium</strong> and LinkedIn.</p>
+          <div class="writing-footer-links">
+            <a class="text-link" href="https://medium.com/secret-window" target="_blank" rel="noopener noreferrer">Explore Secret Window <span>↗</span></a>
+            <a class="text-link" href="https://www.linkedin.com/in/nilotpalp/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn <span>↗</span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -441,6 +459,8 @@
   <footer class="site-footer">
     <div class="shell footer-inner"><a class="footer-brand" href="#home">Nilotpal Paul<span>.</span></a><span>PRODUCT LEADER · ENTERPRISE AI · PLATFORMS</span><span>© <span id="year"></span></span></div>
   </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top" hidden><span aria-hidden="true">↑</span></button>
 
   <div class="ask-agent-root">
     <button class="ask-agent-launcher" id="askAgentLauncher" type="button" aria-haspopup="dialog" aria-controls="askAgentPanel" aria-expanded="false">

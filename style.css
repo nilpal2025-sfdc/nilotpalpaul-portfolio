@@ -503,3 +503,35 @@ a{color:inherit}
  .ask-agent-start button{min-height:0;padding:10px}
  .ask-agent-start button b{padding-top:5px}
 }
+
+
+/* Milestone 5 — writing discovery, career detail and navigation polish */
+.writing-filters{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 17px}
+.writing-filter{border:1px solid #e0e3eb;border-radius:999px;padding:8px 12px;background:#fff;color:var(--muted);font:650 9px var(--sans);cursor:pointer}
+.writing-filter:hover{border-color:#b8bcdb;color:var(--ink)}
+.writing-filter.active{background:#292d49;border-color:#292d49;color:#fff}
+.writing-filters>span{margin-left:auto;font:8px var(--mono);color:#8b92a0}
+.writing-card[hidden]{display:none}
+.writing-card-featured{border-color:#c9cbed;background:linear-gradient(145deg,#fff 0%,#fafaff 100%)}
+.writing-card-featured h3{font-size:21px}
+.writing-footer-links{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.experience-expand{margin-top:8px;border-top:1px solid #eceef2;padding-top:7px;width:100%}
+.experience-expand summary{display:inline-flex;align-items:center;gap:6px;list-style:none;cursor:pointer;color:var(--accent-dark);font:700 8px var(--sans)}
+.experience-expand summary::-webkit-details-marker{display:none}
+.experience-expand summary:after{content:"+";font:13px var(--sans)}
+.experience-expand[open] summary:after{content:"−"}
+.experience-expand ul{margin:9px 0 2px;padding-left:15px;max-width:740px}
+.experience-expand li{font:9px/1.65 var(--sans);color:var(--ink-soft);margin:4px 0}
+.reading-progress{position:fixed;z-index:100;top:0;left:0;width:100%;height:3px;background:transparent;pointer-events:none}
+.reading-progress span{display:block;width:0;height:100%;background:var(--accent);transition:width .08s linear}
+.back-to-top{position:fixed;z-index:55;right:30px;bottom:94px;width:40px;height:40px;border:1px solid #dedfeb;border-radius:50%;background:rgba(255,255,255,.96);color:var(--ink);font:700 18px var(--sans);box-shadow:0 5px 18px rgba(34,40,65,.12);cursor:pointer;transition:transform .18s ease,opacity .18s ease}
+.back-to-top:hover{transform:translateY(-3px);border-color:#b9bddb;color:var(--accent-dark)}
+.back-to-top[hidden]{display:none}
+@media(max-width:760px){
+ .writing-filters{gap:6px}
+ .writing-filter{font-size:8px;padding:7px 10px}
+ .writing-filters>span{width:100%;margin:2px 0 0}
+ .writing-footer-links{gap:13px;flex-direction:column;align-items:flex-start}
+ .back-to-top{right:17px;bottom:83px;width:36px;height:36px}
+ .experience-expand li{font-size:8px}
+}
