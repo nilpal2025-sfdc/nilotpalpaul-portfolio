@@ -405,3 +405,22 @@ a{color:inherit}
  .visitor-path strong{margin:9px 0 4px;font-size:15px}
  .visitor-path b{padding-top:9px}
 }
+
+
+/* Milestone 2 — product case study storytelling */
+.case-study-detail{grid-column:1/-1;margin-top:2px;border-top:1px solid #e7e9ef;border-bottom:1px solid #e7e9ef}
+.case-study-detail summary{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 2px;cursor:pointer;list-style:none}
+.case-study-detail summary::-webkit-details-marker{display:none}
+.case-study-detail summary span:first-child{font:700 10px var(--display);color:var(--ink)}
+.case-study-detail summary span:last-child{font:8px var(--mono);letter-spacing:.35px;color:var(--muted)}
+.case-study-detail summary:after{content:"+";font:16px var(--sans);color:var(--accent);margin-left:6px}
+.case-study-detail[open] summary:after{content:"−"}
+.case-study-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:4px 0 17px}
+.case-study-grid>div{min-width:0}
+.case-study-grid b{display:block;margin-bottom:6px;font:700 9px var(--mono);letter-spacing:.45px;color:var(--accent-dark);text-transform:uppercase}
+.case-study-grid p{font:10px/1.7 var(--sans);color:var(--ink-soft);margin:0}
+@media(max-width:760px){
+ .case-study-detail summary{align-items:flex-start;flex-wrap:wrap;gap:5px}
+ .case-study-detail summary span:last-child{order:3;width:100%}
+ .case-study-grid{grid-template-columns:1fr;gap:13px;padding-bottom:14px}
+}
