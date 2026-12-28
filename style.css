@@ -305,3 +305,46 @@ a{color:inherit}
  .ask-agent-panel{position:fixed;right:10px;bottom:78px;width:calc(100vw - 20px);height:min(690px,calc(100dvh - 100px));min-height:390px;border-radius:16px}
  .ask-agent-footer{font-size:8px}
 }
+
+
+/* Company brand marks and attributed achievement details */
+.company-names{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.company-logo-link{display:flex;align-items:center;justify-content:center;width:112px;height:48px;padding:7px 10px;background:#fff;border:1px solid #e4e6ed;border-radius:4px;transition:border-color .18s ease,transform .18s ease}
+.company-logo-link:hover{border-color:#c3c7d9;transform:translateY(-1px)}
+.company-logo-link img{display:block;max-width:100%;max-height:32px;width:auto;height:auto;object-fit:contain}
+.experience-info{display:flex;flex-direction:column;align-items:flex-start!important;gap:7px!important}
+.experience-company{display:flex;align-items:center;gap:12px;min-height:28px}
+.experience-company strong{font:750 15px var(--display);letter-spacing:-.2px}
+.experience-logo{display:block;width:auto;max-width:78px;max-height:26px;object-fit:contain;flex:0 0 auto}
+.experience-logo.salesforce-logo{max-height:32px;max-width:52px}
+.experience-logo.naukri-logo{max-width:82px}
+.work-logo{display:block;width:auto;max-width:86px;max-height:31px;object-fit:contain;object-position:left center;margin:0 0 1px}
+.work-logo.salesforce-logo{max-width:53px;max-height:37px}
+.work-logo.naukri-logo{max-width:87px;max-height:27px}
+.work-item .work-meta>div strong{font-size:12px}
+.acronym-glossary{margin:30px 0 0;background:#fff;border:1px solid #e0e3e9;border-radius:5px;overflow:hidden}
+.acronym-glossary summary{padding:16px 19px;font:700 12px var(--display);color:var(--ink);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between}
+.acronym-glossary summary::-webkit-details-marker{display:none}
+.acronym-glossary summary:after{content:"+";font:400 18px var(--sans);color:var(--accent)}
+.acronym-glossary[open] summary:after{content:"−"}
+.acronym-glossary dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:0;padding:0 19px 12px;border-top:1px solid #e9ebf1}
+.acronym-glossary dl>div{padding:11px 14px 10px 0;border-bottom:1px solid #eef0f4}
+.acronym-glossary dt{font:700 10px var(--mono);color:var(--accent);margin:0 0 4px}
+.acronym-glossary dd{font:10px/1.55 var(--sans);color:var(--ink-soft);margin:0}
+@media(max-width:760px){
+ .company-names{gap:8px}
+ .company-logo-link{width:96px;height:43px;padding:6px 8px}
+ .company-logo-link img{max-height:28px}
+ .experience-info{gap:6px!important}
+ .experience-company{gap:10px}
+ .experience-company strong{font-size:14px}
+ .experience-logo{max-height:23px;max-width:68px}
+ .experience-logo.salesforce-logo{max-height:27px;max-width:45px}
+ .experience-logo.naukri-logo{max-width:74px}
+ .work-logo{max-height:27px;max-width:78px}
+ .work-logo.salesforce-logo{max-width:46px;max-height:32px}
+ .work-logo.naukri-logo{max-width:78px}
+ .acronym-glossary dl{grid-template-columns:1fr}
+ .acronym-glossary summary{padding:14px 15px}
+ .acronym-glossary dl{padding:0 15px 10px}
+}
