@@ -20,6 +20,7 @@
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#approach">Philosophy</a>
+        <a href="#playground">AI playground</a>
         <a href="#experience">Experience</a>
         <a href="#work">Selected work</a>
         <a href="#writing">Writing</a>
@@ -133,9 +134,65 @@
 
         
 
+    <section class="section playground-section" id="playground">
+      <div class="shell">
+        <div class="section-kicker">03 / AI PRODUCT PLAYGROUND</div>
+        <div class="section-heading">
+          <h2>Explore the product<br><span>thinking in action.</span></h2>
+          <p>Two small, interactive examples of how AI can support complex enterprise workflows—with context, explainability and human review built into the experience.</p>
+        </div>
+        <div class="playground-disclosure"><span class="playground-disclosure-icon">i</span><p><strong>Illustrative demonstration.</strong> These examples use fictional data and pre-authored outputs. They do not call an AI model, represent Salesforce screens, use customer or patient data, or make operational recommendations.</p></div>
+        <div class="playground-shell">
+          <div class="playground-tabs" role="group" aria-label="Select an illustrative workflow">
+            <button type="button" class="playground-tab active" data-demo="hcp" aria-pressed="true"><span>01</span> HCP visit preparation</button>
+            <button type="button" class="playground-tab" data-demo="site" aria-pressed="false"><span>02</span> Clinical site comparison</button>
+          </div>
+          <div class="playground-workflow" id="hcpDemo">
+            <div class="playground-workflow-copy">
+              <span class="playground-overline">CUSTOMER ENGAGEMENT · FICTIONAL SCENARIO</span>
+              <h3>Prepare for a more informed conversation.</h3>
+              <p>Explore how an assistant could assemble relevant context from a fictional HCP profile and recent interactions—while keeping the field representative in control.</p>
+              <label for="hcpFocus">What is the representative preparing for?</label>
+              <select id="hcpFocus" class="playground-select">
+                <option value="followup">A follow-up after a recent interaction</option>
+                <option value="new">A first discussion on a therapy area</option>
+                <option value="medical">A medical information follow-up</option>
+              </select>
+              <button type="button" class="button button-primary playground-run" id="runHcpDemo">Generate example briefing <span>↗</span></button>
+            </div>
+            <div class="playground-result" id="hcpResult" aria-live="polite">
+              <div class="playground-result-placeholder"><span>01</span><strong>Your briefing will appear here.</strong><p>Choose a scenario and generate an illustrative output to see how context can be organised for human review.</p></div>
+            </div>
+          </div>
+          <div class="playground-workflow" id="siteDemo" hidden>
+            <div class="playground-workflow-copy">
+              <span class="playground-overline">CLINICAL DEVELOPMENT · FICTIONAL SCENARIO</span>
+              <h3>Compare research sites against study needs.</h3>
+              <p>See how a decision-support experience could organise site signals, surface trade-offs and leave final selection with the study team.</p>
+              <label for="sitePriority">What is the primary evaluation priority?</label>
+              <select id="sitePriority" class="playground-select">
+                <option value="access">Potential patient access</option>
+                <option value="readiness">Study start-up readiness</option>
+                <option value="experience">Relevant trial experience</option>
+              </select>
+              <button type="button" class="button button-primary playground-run" id="runSiteDemo">Compare fictional sites <span>↗</span></button>
+            </div>
+            <div class="playground-result" id="siteResult" aria-live="polite">
+              <div class="playground-result-placeholder"><span>02</span><strong>Your comparison will appear here.</strong><p>Choose an evaluation priority and compare synthetic site profiles. No actual sites or patient records are used.</p></div>
+            </div>
+          </div>
+          <div class="playground-principles">
+            <div><span>01</span><strong>Ground in context</strong><p>Use relevant, permissioned information rather than generic prompts.</p></div>
+            <div><span>02</span><strong>Make reasoning reviewable</strong><p>Show the signals and gaps behind a suggested next step.</p></div>
+            <div><span>03</span><strong>Keep humans accountable</strong><p>Support decisions without silently taking ownership away from people.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 <section class="section experience-section" id="experience">
       <div class="shell">
-        <div class="section-kicker">03 / EXPERIENCE</div>
+        <div class="section-kicker">04 / EXPERIENCE</div>
         <div class="section-heading experience-heading">
           <h2>Experience across<br><span>different worlds.</span></h2>
           <p>From consumer products and global financial infrastructure to enterprise AI.</p>
@@ -154,7 +211,7 @@
 
     <section class="section work-section" id="work">
       <div class="shell">
-        <div class="section-kicker">04 / SELECTED WORK</div>
+        <div class="section-kicker">05 / SELECTED WORK</div>
         <div class="section-heading">
           <h2>A few products.<br><span>Clear outcomes.</span></h2>
           <p>Examples of the problems I’ve led, the products built and the impact delivered.</p>
@@ -323,7 +380,7 @@
 
     <section class="section writing-section" id="writing">
       <div class="shell">
-        <div class="section-kicker">05 / WRITING &amp; PERSPECTIVES</div>
+        <div class="section-kicker">06 / WRITING &amp; PERSPECTIVES</div>
         <div class="section-heading">
           <h2>Ideas behind<br><span>the work.</span></h2>
           <p>Notes on enterprise AI, product management and leadership—connecting technology choices to real customer and business problems.</p>
@@ -361,7 +418,7 @@
 
     <section class="contact-section" id="contact">
       <div class="shell contact-inner">
-        <div class="section-kicker">06 / CONTACT</div>
+        <div class="section-kicker">07 / CONTACT</div>
         <h2>Have a complex<br>product problem<br><span>worth solving?</span></h2>
         <div class="contact-bottom">
           <p>I’m interested in conversations around enterprise AI, platform products and product leadership.</p>
@@ -424,6 +481,7 @@
     </section>
   </div>
 
+  <script src="playground.js"></script>
   <script src="script.js"></script>
   <script src="assistant.js"></script>
 </body>
