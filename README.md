@@ -2,7 +2,7 @@
 
 A responsive professional portfolio built with HTML, CSS and vanilla JavaScript.
 
-## Preview locally
+## Preview locally on desktop or mobile
 Open `index.html` in a browser.
 
 ## Publish with GitHub Pages
