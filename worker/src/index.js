@@ -122,18 +122,33 @@ export default {
     try {
       const result = await env.AI.run(MODEL, {
         messages,
-        max_tokens: 420,
-        temperature: 0.25
+        max_completion_tokens: 420,
+        temperature: 0.25,
+        // Gemma 4 can spend its response budget on hidden reasoning.
+        // Disable thinking so the assistant returns a normal chat answer.
+        chat_template_kwargs: { enable_thinking: false }
       });
 
-      const answer =
+      const rawAnswer =
         result?.choices?.[0]?.message?.content ??
+        result?.choices?.[0]?.text ??
         result?.response ??
         result?.result?.response ??
+        result?.message?.content ??
         "";
 
+      const answer = Array.isArray(rawAnswer)
+        ? rawAnswer.map(part => typeof part === "string" ? part : part?.text || "").join("")
+        : rawAnswer;
+
       if (typeof answer !== "string" || !answer.trim()) {
-        return responseJson({ error: "I couldn't prepare a reliable answer just now. Please try again." }, 502, origin);
+        // Log shape metadata only; never log the visitor's prompt or the full profile.
+        console.error("Workers AI returned no text", {
+          resultKeys: result && typeof result === "object" ? Object.keys(result) : [],
+          choiceKeys: result?.choices?.[0] ? Object.keys(result.choices[0]) : [],
+          finishReason: result?.choices?.[0]?.finish_reason || null
+        });
+        return responseJson({ error: "The AI model returned an empty answer. Please try again." }, 502, origin);
       }
 
       return responseJson({ answer: answer.trim() }, 200, origin);
